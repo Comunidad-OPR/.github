@@ -1,27 +1,25 @@
-<p align="center">
-  <a href="https://github.com/Comunidad-OPR/herramientas"><img src="https://raw.githubusercontent.com/Comunidad-OPR/herramientas/HEAD/arte/portada-opr.png" width="100%" alt="Skills de OPR. Doce skills y seis agentes gratis, en español, para tu negocio."></a>
-</p>
+<picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Comunidad-OPR/.github/HEAD/profile/arte/comunidad-portada-cel.webp"><img src="https://raw.githubusercontent.com/Comunidad-OPR/.github/HEAD/profile/arte/comunidad-portada.webp" width="100%" alt="Comunidad OPR. Herramientas de IA gratis y en español, hechas para resolver lo de todos los días en tu negocio. 12 skills y 6 agentes."></picture>
 
-<p align="center"><b>Herramientas de IA gratis para tu negocio, en español.</b><br>Las hace OPR Solutions y las explica <a href="https://instagram.com/soyoswaldoopr">@soyoswaldoopr</a>.</p>
+<p align="center"><b>Escoge lo que quieres resolver.</b><br>Para descargar no necesitas cuenta de GitHub ni saber programar.</p>
 
-## ¿Qué quieres resolver?
+<a href="https://github.com/Comunidad-OPR/clientes"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Comunidad-OPR/.github/HEAD/profile/arte/comunidad-clientes-cel.webp"><img src="https://raw.githubusercontent.com/Comunidad-OPR/.github/HEAD/profile/arte/comunidad-clientes.webp" width="100%" alt="Clientes, 5 skills y 2 agentes. Que regresen y que les contestes bien."></picture></a>
 
-| Quiero | Lo que te sirve | Descarga |
-|---|---|---|
-| Saber qué pedir, qué me deja cada cosa y qué revisar antes de firmar | [**Números**](https://github.com/Comunidad-OPR/herramientas/tree/HEAD/plugins/opr-numeros), 4 skills y 2 agentes | [ZIP](https://github.com/Comunidad-OPR/herramientas/releases/latest/download/opr-numeros.zip) |
-| Que mis clientes regresen y contestarles bien | [**Clientes**](https://github.com/Comunidad-OPR/herramientas/tree/HEAD/plugins/opr-clientes), 5 skills y 2 agentes | [ZIP](https://github.com/Comunidad-OPR/herramientas/releases/latest/download/opr-clientes.zip) |
-| No compartir ni instalar algo que me meta en problemas | [**Seguridad**](https://github.com/Comunidad-OPR/herramientas/tree/HEAD/plugins/opr-seguridad), 3 skills y 2 agentes | [ZIP](https://github.com/Comunidad-OPR/herramientas/releases/latest/download/opr-seguridad.zip) |
+[Recupera clientes](https://github.com/Comunidad-OPR/recupera-clientes) · [Contesta clientes](https://github.com/Comunidad-OPR/contesta-clientes) · [Suena a ti](https://github.com/Comunidad-OPR/suena-a-ti) · [Conoce tu negocio](https://github.com/Comunidad-OPR/conoce-tu-negocio) · [Diseño con tu marca](https://github.com/Comunidad-OPR/diseno-con-tu-marca)
 
-Para descargar no necesitas cuenta de GitHub ni saber programar. Si solo quieres una skill, [aquí están las doce por separado](https://github.com/Comunidad-OPR/herramientas#escoge-la-que-necesitas).
+<a href="https://github.com/Comunidad-OPR/numeros"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Comunidad-OPR/.github/HEAD/profile/arte/comunidad-numeros-cel.webp"><img src="https://raw.githubusercontent.com/Comunidad-OPR/.github/HEAD/profile/arte/comunidad-numeros.webp" width="100%" alt="Números, 4 skills y 2 agentes. Qué pedir, qué te deja y qué firmar."></picture></a>
 
-## Cómo empezar
+[Pide a tiempo](https://github.com/Comunidad-OPR/pide-a-tiempo) · [Cuánto te deja](https://github.com/Comunidad-OPR/cuanto-te-deja) · [Antes de firmar](https://github.com/Comunidad-OPR/antes-de-firmar) · [Junta con acuerdos](https://github.com/Comunidad-OPR/junta-con-acuerdos)
 
-1. Descarga el ZIP y no lo descomprimas.
-2. Instálalo en Claude o súbelo a un chat de ChatGPT, [con estos pasos](https://github.com/Comunidad-OPR/herramientas#instala-una-skill).
-3. Prueba primero [Conoce tu negocio](https://github.com/Comunidad-OPR/herramientas/tree/HEAD/plugins/opr-clientes/skills/conoce-tu-negocio), que le explica tu negocio a la IA para que no empiece de cero.
+<a href="https://github.com/Comunidad-OPR/seguridad"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Comunidad-OPR/.github/HEAD/profile/arte/comunidad-seguridad-cel.webp"><img src="https://raw.githubusercontent.com/Comunidad-OPR/.github/HEAD/profile/arte/comunidad-seguridad.webp" width="100%" alt="Seguridad, 3 skills y 2 agentes. Antes de compartir, instalar o pagar."></picture></a>
 
-¿Quieres enterarte cuando subamos algo? [Así activas los avisos](https://github.com/Comunidad-OPR/herramientas#que-te-avise-cuando-haya-algo-nuevo). Y para aprender a usar la IA paso a paso, está la [comunidad de OPR](https://oprsolutions.mx/comunidad).
+[Tapa tus datos](https://github.com/Comunidad-OPR/tapa-tus-datos) · [Revisa antes de instalar](https://github.com/Comunidad-OPR/revisa-antes-de-instalar) · [Prueba tu agente](https://github.com/Comunidad-OPR/prueba-tu-agente)
+
+### ¿No sabes por cuál empezar?
+
+Empieza con [Conoce tu negocio](https://github.com/Comunidad-OPR/conoce-tu-negocio). Te hace unas preguntas y te deja una ficha, para que la IA no empiece de cero cada vez.
+
+Y si quieres aprender a usar la IA paso a paso, entra a la [comunidad de OPR](https://oprsolutions.mx/comunidad).
 
 ---
 
-<p align="center">Creadas por <a href="https://oprsolutions.mx">OPR Solutions</a> para su comunidad · <a href="https://instagram.com/soyoswaldoopr">@soyoswaldoopr</a><br>Tecnología clara para crecer.</p>
+<p align="center">Hecho por <a href="https://oprsolutions.mx">OPR Solutions</a> para su comunidad · <a href="https://instagram.com/soyoswaldoopr">@soyoswaldoopr</a><br>Tecnología clara para crecer.</p>
