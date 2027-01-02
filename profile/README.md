@@ -14,6 +14,8 @@
 
 [Tapa tus datos](https://github.com/Comunidad-OPR/tapa-tus-datos) · [Revisa antes de instalar](https://github.com/Comunidad-OPR/revisa-antes-de-instalar) · [Prueba tu agente](https://github.com/Comunidad-OPR/prueba-tu-agente)
 
+Todas se instalan en Claude. Las skills también se usan en ChatGPT, subiendo el ZIP a un chat.
+
 ### ¿No sabes por cuál empezar?
 
 Empieza con [Conoce tu negocio](https://github.com/Comunidad-OPR/conoce-tu-negocio). Te hace unas preguntas y te deja una ficha, para que la IA no empiece de cero cada vez.
@@ -23,3 +25,4 @@ Y si quieres aprender a usar la IA paso a paso, entra a la [comunidad de OPR](ht
 ---
 
 <p align="center">Hecho por <a href="https://oprsolutions.mx">OPR Solutions</a> para su comunidad · <a href="https://instagram.com/soyoswaldoopr">@soyoswaldoopr</a><br>Tecnología clara para crecer.</p>
+<p align="center"><sub>Proyecto independiente de OPR Solutions. No está afiliado a Anthropic ni a OpenAI, ni respaldado por ellos.</sub></p>
